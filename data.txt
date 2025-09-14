@@ -1,0 +1,6 @@
+Gyms: (gym_id, name, address, phone_number)
+Members: (member_id, first_name, last_name, address, date_of_birth, gender, home_gym_id (FK to Gyms))
+Coaches: (coach_id, first_name, last_name, age, specialty)
+Sessions: (session_id, sport_type, schedule, max_capacity (default: 20), gym_id (FK to Gyms))
+Session_Registrations: (registration_id, session_id (FK to Sessions), member_id (FK to Members), registration_date)
+Session_Coaches: (session_id (FK to Sessions), coach_id (FK to Coaches))
